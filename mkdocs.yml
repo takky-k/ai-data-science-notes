@@ -66,9 +66,12 @@ nav:
   - LLM:
       - 目次: llm/index.md
       - Self-Attention: llm/attention.md
-  - 原本スキャン:
+  - 生の写真:
       - 一覧: originals/index.md
       - LLMノート 01–06: originals/llm-001.md
+  - 補正スキャン:
+      - 一覧: scans/index.md
+      - LLMノート 01–06: scans/llm-001.md
   - 文字起こし:
       - 一覧: transcripts/index.md
       - LLMノート 01–06: transcripts/llm-001.md
