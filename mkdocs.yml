@@ -1,0 +1,75 @@
+site_name: AI & Data Science Notes
+site_description: 統計学・機械学習・LLMの日本語学習ノート
+site_url: https://takky-k.github.io/ai-data-science-notes/
+repo_url: https://github.com/takky-k/ai-data-science-notes
+repo_name: takky-k/ai-data-science-notes
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: ja
+  font: false
+  icon:
+    logo: material/book-open-page-variant-outline
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.action.edit
+plugins:
+  - search:
+      lang:
+        - ja
+        - en
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      permalink: true
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - ホーム: index.md
+  - 統計学:
+      - 目次: statistics/index.md
+      - 確率変数と期待値: statistics/expectation.md
+  - 機械学習:
+      - 目次: machine-learning/index.md
+      - 学習と評価: machine-learning/evaluation.md
+  - LLM:
+      - 目次: llm/index.md
+      - Self-Attention: llm/attention.md
+  - 原本スキャン:
+      - 一覧: originals/index.md
+      - LLMノート 01–06: originals/llm-001.md
+  - 文字起こし:
+      - 一覧: transcripts/index.md
+      - LLMノート 01–06: transcripts/llm-001.md
+  - ノートの追加方法: contribute.md
