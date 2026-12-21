@@ -26,6 +26,7 @@ theme:
   features:
     - navigation.tabs
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -66,17 +67,16 @@ nav:
   - LLM:
       - 目次: llm/index.md
       - Self-Attention: llm/attention.md
-  - 生の写真:
-      - 一覧: originals/index.md
-      - LLMノート 01–06: originals/llm-001.md
-      - ガウス過程回帰（2026-12-21）: originals/gp-001.md
-  - 補正スキャン:
-      - 一覧: scans/index.md
-      - LLMノート 01–06: scans/llm-001.md
-      - ガウス過程回帰（2026-12-21）: scans/gp-001.md
-  - 文字起こし:
-      - 一覧: transcripts/index.md
-      - LLMノート 01–06: transcripts/llm-001.md
-      - ガウス過程回帰（2026-12-21）: transcripts/gp-001.md
+  - 学習ノート:
+      - notes/index.md
+      - 2026-12-21｜ガウス過程回帰:
+          - notes/2026-12-21/index.md
+          - 原本写真: originals/gp-001.md
+          - 補正スキャン: scans/gp-001.md
+          - 文字起こし: transcripts/gp-001.md
+      - 2026-12-19 登録｜LLM基礎:
+          - notes/2026-12-19/index.md
+          - 原本写真: originals/llm-001.md
+          - 補正スキャン: scans/llm-001.md
+          - 文字起こし: transcripts/llm-001.md
   - ノートの追加方法: contribute.md
-

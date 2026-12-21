@@ -26,36 +26,28 @@
 
 </div>
 
-## 手書きノート
+## 学習ノート
+
+学習記録を日付ごとにまとめています。
 
 <div class="grid cards" markdown>
 
-- **生の写真**
+- **2026年12月21日｜ガウス過程回帰**
 
-    撮影時の画像をそのまま保存。
+    全2ページ
 
-    [生の写真を読む](originals/index.md)
+    線形回帰、多変量正規分布、共分散、ガウス過程回帰、Name That LLMへの応用。
 
-- **補正スキャン**
+    [記録を開く](notes/2026-12-21/index.md)
 
-    影・色むら・余白を補正した読みやすい画像。
+- **2026年12月19日登録｜LLM基礎**
 
-    [補正スキャンを見る](scans/index.md)
+    全6ページ
 
-- **文字起こし**
+    Hugging Face、Transformer、BERT、Attention、Classification Head、Fine-tuning、LoRA。
 
-    原本を参照しながら検索、コピーできるテキスト版。
-
-    [文字起こしを読む](transcripts/index.md)
+    [記録を開く](notes/2026-12-19/index.md)
 
 </div>
 
-## 最近の学習記録
-
-- 2026年12月21日：ガウス過程回帰（[生の写真](originals/gp-001.md) ｜ [補正スキャン](scans/gp-001.md) ｜ [文字起こし](transcripts/gp-001.md)）
-
-[ノートの追加方法](contribute.md)
-
-!!! note "学習記録について"
-    最初の理論ページはサイト機能を確認するためのサンプルです。LLM手書きノート6ページと、2026年12月21日のガウス過程回帰ノート2ページを掲載しています。
-
+[学習ノート一覧](notes/index.md) ｜ [ノートの追加方法](contribute.md)
