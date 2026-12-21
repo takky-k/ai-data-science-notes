@@ -69,10 +69,14 @@ nav:
   - 生の写真:
       - 一覧: originals/index.md
       - LLMノート 01–06: originals/llm-001.md
+      - ガウス過程回帰（2026-12-21）: originals/gp-001.md
   - 補正スキャン:
       - 一覧: scans/index.md
       - LLMノート 01–06: scans/llm-001.md
+      - ガウス過程回帰（2026-12-21）: scans/gp-001.md
   - 文字起こし:
       - 一覧: transcripts/index.md
       - LLMノート 01–06: transcripts/llm-001.md
+      - ガウス過程回帰（2026-12-21）: transcripts/gp-001.md
   - ノートの追加方法: contribute.md
+
